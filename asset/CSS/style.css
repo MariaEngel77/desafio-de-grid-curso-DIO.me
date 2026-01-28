@@ -1,0 +1,120 @@
+body {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 56px repeat(3, 280px);
+    
+    grid-template-areas: "header header header header header"
+    "guide grid grid grid grid"
+    "guide grid grid grid grid"
+    "guide grid grid grid grid";
+    
+}
+header {
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;  
+    margin-bottom: 20px;
+}
+
+.yt {
+    display: flex;
+    gap: 20px
+}
+
+.form {
+    width: 385px;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    background: rgb(235, 235, 235);
+    border-radius: 0 20px 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px 
+}
+
+.search {
+    width: 348px;
+    height: 40px;
+    border: 1px solid black;   
+}
+
+.search1 {
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+}
+
+.image {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.guide {
+    display: flex;
+    grid-area: guide;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+}
+
+main {
+    display: contents;
+}
+
+.thumb {
+    width: 250px;
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    gap: 10px;
+}   
+
+.img-01 {
+    width: 250px;
+    height: 140px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    align-content: center;
+} 
+
+.info {
+    width: 250px;
+    height: 110px;
+    display: flex;
+    flex-direction: row;
+    font-size: 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.info h3 {
+    font-size: 12px;
+    margin: 0px;
+}
+
+.info p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.info-01 p {
+    font-size: 12px;
+    margin: 0px;
+}
